@@ -24,3 +24,11 @@ pip install pandas numpy matplotlib jupyter
 3. Department-wise employee information was reviewed.
 4. Salary information was analysed.
 5. Charts were created to understand the dataset.
+
+## Project Status
+
+- Repository created successfully.
+- Folder structure completed.
+- Employee dataset added.
+- Analysis documentation completed.
+- Git commits pushed to GitHub.
